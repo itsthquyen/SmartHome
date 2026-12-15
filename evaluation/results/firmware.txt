@@ -1,0 +1,7 @@
+#12 8.160 Creating esp32 image...
+#12 8.160 Successfully created esp32 image.
+#12 39.33 RAM:   [=         ]  14.4% (used 47068 bytes from 327680 bytes)
+#12 39.33 Flash: [======    ]  62.0% (used 813153 bytes from 1310720 bytes)
+#12 39.64 Creating esp32 image...
+#12 39.64 Successfully created esp32 image.
+#12 40.66 ========================= [SUCCESS] Took 39.06 seconds =========================

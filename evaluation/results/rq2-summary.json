@@ -1,0 +1,15 @@
+{
+  "A": {
+    "TRUE": 0,
+    "FALSE": 98,
+    "TIE": 2,
+    "NO_SUCCESS": 0
+  },
+  "B": {
+    "TRUE": 20,
+    "FALSE": 0,
+    "TIE": 0,
+    "NO_SUCCESS": 80
+  },
+  "unknown": 60
+}

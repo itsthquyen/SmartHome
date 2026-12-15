@@ -1,0 +1,5 @@
+{
+  "crossHomeSocketLeak": false,
+  "revocation": true,
+  "viewerWrite": false
+}

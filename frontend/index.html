@@ -1,0 +1,174 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>SmartNest · Nhà thông minh</title>
+  </head>
+  <body>
+    <svg width="0" height="0" style="position: absolute" aria-hidden="true">
+      <defs>
+        <symbol id="home" viewBox="0 0 24 24">
+          <path d="M3 10 12 3l9 7v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2Z M7 12q5 6 10 0M9 17q3 2 6 0" />
+        </symbol>
+        <symbol id="reset" viewBox="0 0 24 24"><path d="M3 4v6h6M3 10a9 9 0 1 1 1 7" /></symbol>
+        <symbol id="plan" viewBox="0 0 24 24">
+          <rect x="3" y="3" width="18" height="18" rx="2" />
+          <path d="M13 3v7m0 5v6M3 13h5m5 0h8" />
+        </symbol>
+        <symbol id="spark" viewBox="0 0 24 24">
+          <path d="M10 4Q11 12 19 13Q11 14 10 22Q9 14 1 13Q9 12 10 4ZM19 2v6m-3-3h6" />
+        </symbol>
+        <symbol id="bulb" viewBox="0 0 24 24">
+          <path d="M9 17c0-3-4-4-4-8a7 7 0 0 1 14 0c0 4-4 5-4 8ZM10 20h4m-3 2h2" />
+        </symbol>
+        <symbol id="history" viewBox="0 0 24 24">
+          <path d="M3 5v6h6M3 11a9 9 0 1 1 2 7M12 7v6l4 2" />
+        </symbol>
+        <symbol id="send" viewBox="0 0 24 24"><path d="m3 11 18-8-8 18-2-8Zm8 2L21 3" /></symbol>
+        <symbol id="test" viewBox="0 0 24 24">
+          <path d="M8 3h8m-6 0v7L4 19q-1 2 2 2h12q3 0 2-2l-6-9V3M8 14h8" />
+        </symbol>
+        <symbol id="water" viewBox="0 0 24 24">
+          <path d="M12 2C9 7 5 10 5 14a7 7 0 0 0 14 0c0-4-4-7-7-12Z" />
+        </symbol>
+      </defs>
+    </svg>
+
+    <div id="root"></div>
+    <div id="parking" hidden>
+      <div id="mapMount">
+        <div class="spread">
+          <h2 class="title">
+            <svg class="ico"><use href="#plan" /></svg><span id="heading">Sơ đồ nhà</span>
+          </h2>
+          <span class="sub" id="total"></span>
+        </div>
+        <svg width="0" height="0" style="position: absolute" aria-hidden="true">
+          <defs>
+            <pattern
+              id="wood"
+              width="148"
+              height="48"
+              patternUnits="userSpaceOnUse"
+              patternTransform="rotate(-30)"
+            >
+              <rect width="148" height="48" fill="#e6d3b8" />
+              <path d="M0 0H148V24H0Z" fill="#eedbc0" />
+              <path d="M0 0H148M0 24H148M2 0v24m76 0v24" stroke="#d0b997" stroke-width="1.1" />
+              <path
+                d="M15 9h55m-23 4h80M19 40h41m35-6h42"
+                stroke="#d6c0a4"
+                stroke-width="1"
+                opacity=".55"
+              />
+            </pattern>
+            <pattern
+              id="weave"
+              width="18"
+              height="18"
+              patternUnits="userSpaceOnUse"
+              patternTransform="rotate(45)"
+            >
+              <rect width="18" height="18" fill="#f6efdb" />
+              <path d="M0 9H18M9 0V18" stroke="#c5aa87" stroke-width="2" opacity=".45" />
+            </pattern>
+            <linearGradient id="sofa">
+              <stop stop-color="#659985" />
+              <stop offset="1" stop-color="#97bea3" />
+            </linearGradient>
+            <linearGradient id="duvet" x2=".15" y2="1">
+              <stop stop-color="#acc7ca" />
+              <stop offset=".35" stop-color="#87a6ad" />
+              <stop offset="1" stop-color="#63848e" />
+            </linearGradient>
+            <radialGradient id="glow">
+              <stop stop-color="#fffde2" />
+              <stop offset=".17" stop-color="#ffe797" stop-opacity=".79" />
+              <stop offset="1" stop-color="#ffc64d" stop-opacity="0" />
+            </radialGradient>
+            <filter id="shadow" x="-35%" y="-35%" width="175%" height="180%">
+              <feDropShadow dx="2" dy="6" stdDeviation="5" flood-color="#402d1c" flood-opacity=".29" />
+            </filter>
+            <g id="plant">
+              <circle r="22" fill="#ede2ca" />
+              <circle r="17" fill="#765340" />
+              <g fill="#2f735d">
+                <ellipse rx="9" ry="22" cy="14" transform="rotate(40)" />
+                <ellipse rx="10" ry="20" cy="15" transform="rotate(210)" />
+                <ellipse rx="11" ry="22" cy="16" transform="rotate(300)" />
+                <ellipse rx="10" ry="21" cy="15" transform="rotate(125)" />
+              </g>
+              <g fill="#609758">
+                <ellipse rx="11" ry="19" cy="12" transform="rotate(90)" />
+                <ellipse rx="10" ry="20" cy="14" transform="rotate(174)" />
+                <ellipse rx="10" ry="17" cy="12" transform="rotate(260)" />
+                <ellipse rx="9" ry="19" cy="10" />
+              </g>
+              <path d="M0 0L-24 1M0 0L-2-27M0 0L21-3M0 0V24" stroke="#9abb78" stroke-width="2" />
+            </g>
+            <g id="lamp">
+              <circle r="24" fill="#ae7951" />
+              <circle r="20" fill="#d4a372" />
+              <circle r="16" fill="#ede5d4" stroke="#bbad99" stroke-width="2" />
+              <circle r="9" fill="#fff9e9" />
+            </g>
+            <linearGradient id="blue">
+              <stop stop-color="#67e7fc" stop-opacity="0" />
+              <stop offset="1" stop-color="#67e7fc" stop-opacity=".72" />
+            </linearGradient>
+            <g id="fanBody">
+              <circle r="35" fill="#f8f6ed" stroke="#627b74" stroke-width="3" />
+              <circle r="30" fill="#d1ddd7" />
+            </g>
+            <g id="blades" fill="#456b63">
+              <path id="wing" d="M-3 2Q-27-22-6-27Q8-28 4-13L3 2Z" />
+              <use href="#wing" transform="rotate(120)" />
+              <use href="#wing" transform="rotate(240)" />
+              <circle r="6" fill="#f6faf6" />
+            </g>
+
+            <pattern id="tileFloor" width="42" height="42" patternUnits="userSpaceOnUse">
+              <rect width="42" height="42" fill="#e3e8e5" stroke="#becdc8" stroke-width="1.6" />
+            </pattern>
+            <pattern id="grass" width="64" height="68" patternUnits="userSpaceOnUse">
+              <rect width="64" height="68" fill="#93b986" />
+              <path
+                d="M10 12l5 6 4-9M29 43l4 5 4-9M52 21l4 8 4-6"
+                stroke="#699962"
+                stroke-width="2"
+                fill="none"
+              />
+            </pattern>
+          </defs>
+        </svg>
+        <div id="mapView">
+          <div class="spread legend">
+            <span>Bấm biểu tượng để bật/tắt hoặc xem thông tin. Chọn tên phòng để phóng to.</span>
+            <div class="row"><i></i>Tắt<i class="active"></i>Bật<i class="sensor"></i>Chỉ xem</div>
+          </div>
+          <label id="previewOption"
+            ><input type="checkbox" id="previewOnly" /> Xem tên trước khi điều khiển</label
+          >
+          <div id="floorplan" aria-label="Mặt bằng nhà"></div>
+          <button id="overview">← Toàn bộ sơ đồ</button>
+        </div>
+      </div>
+    </div>
+    <div id="inspector" hidden role="region" aria-label="Điều khiển trên sơ đồ">
+      <div class="spread">
+        <strong id="deviceTitle"></strong><button id="hideInfo" aria-label="Đóng thông tin">×</button>
+      </div>
+      <div class="spread">
+        <span id="deviceStatus" role="status"></span><button id="mapPower" class="primary"></button>
+      </div>
+      <div class="spread" id="adjust">
+        <button id="less" aria-label="Giảm">−</button><label id="parameter" for="setting"></label
+        ><input type="range" id="setting" /><button id="more" aria-label="Tăng">+</button>
+      </div>
+    </div>
+    <div id="tip" role="tooltip" hidden></div>
+
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

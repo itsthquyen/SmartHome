@@ -1,0 +1,29 @@
+user backend
+topic read smartnest/v1/+/+/ack
+topic read smartnest/v1/+/+/state
+topic read smartnest/v1/+/+/telemetry
+topic read smartnest/v1/+/+/availability
+topic read smartnest/lab/log
+topic read smartnest/lab/online
+topic write smartnest/v1/+/+/cmd
+topic write smartnest/lab/config
+topic write smartnest/lab/control
+
+user simulator
+topic read smartnest/v1/+/+/cmd
+topic read smartnest/lab/config
+topic read smartnest/lab/control
+topic write smartnest/lab/log
+topic write smartnest/lab/online
+topic write smartnest/v1/+/+/ack
+topic write smartnest/v1/+/+/state
+topic write smartnest/v1/+/+/telemetry
+topic write smartnest/v1/+/+/availability
+
+user board
+topic read smartnest/v1/home-a/d0/cmd
+topic write smartnest/v1/home-a/d0/ack
+topic write smartnest/v1/home-a/d0/state
+topic write smartnest/v1/home-a/d0/availability
+topic write smartnest/v1/home-a/d13/telemetry
+topic write smartnest/v1/home-a/d14/telemetry

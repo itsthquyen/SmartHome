@@ -1,0 +1,134 @@
+.login {
+  min-height: 95vh;
+  display: grid;
+  place-items: center;
+  padding: 20px;
+}
+.login section {
+  padding: 34px;
+  width: min(100%, 430px);
+}
+.login h1 {
+  margin: 24px 0 4px;
+}
+.login form {
+  margin: 20px 0 0;
+  padding: 0;
+  display: grid;
+  gap: 16px;
+  background: white;
+  border: 0;
+}
+.login input,
+.fields input:not([type='checkbox']),
+.fields select {
+  padding: 10px;
+  width: 100%;
+  background: #f6faf6;
+  border: 1px solid var(--line);
+  border-radius: 9px;
+  display: block;
+  margin-top: 5px;
+  font: inherit;
+}
+.login button,
+.fields button {
+  min-height: 42px;
+}
+.fields {
+  display: flex;
+  align-items: end;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin: 16px 0;
+  padding: 14px;
+  border-radius: 12px;
+  background: #f3f6f3;
+}
+.fields > * {
+  flex: 1 1 160px;
+  min-width: 0;
+}
+.fields label {
+  font-size: 14px;
+}
+.rule {
+  border-top: 1px solid var(--line);
+  padding: 12px 0;
+}
+.record {
+  width: 100%;
+  display: grid;
+  justify-content: start;
+  text-align: left;
+  margin: 6px 0;
+}
+.error,
+[role='alert'] {
+  color: #8a301e;
+  background: #fff0ea;
+  padding: 9px;
+  border-radius: 12px;
+  position: sticky;
+  top: 0;
+  z-index: 6;
+}
+.jump {
+  white-space: nowrap;
+}
+button:disabled {
+  cursor: default;
+}
+#details {
+  overflow-wrap: anywhere;
+}
+#details p {
+  margin: 10px 0;
+}
+code {
+  font-size: 13px;
+}
+nav .row {
+  flex-wrap: wrap;
+}
+.tile button.switch:disabled {
+  opacity: 0.85;
+}
+.msg {
+  white-space: pre-line;
+}
+@media (max-width: 780px) {
+  nav .wrap {
+    height: auto;
+    flex-wrap: wrap;
+    padding: 9px 0;
+  }
+  nav small {
+    display: none;
+  }
+  .chat {
+    position: static;
+  }
+}
+.bars {
+  display: flex;
+  align-items: end;
+  gap: 10px;
+  padding: 10px 4px;
+  overflow: auto;
+  min-height: 140px;
+}
+.bars div {
+  display: grid;
+  justify-items: center;
+  font-size: 12px;
+}
+.bars i {
+  display: block;
+  width: 22px;
+  background: #1e7659;
+  border-radius: 6px 6px 0 0;
+}
+.map h2 {
+  margin: 12px 0;
+}

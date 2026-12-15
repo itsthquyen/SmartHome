@@ -1,0 +1,8 @@
+{
+  "schedule": true,
+  "cancel": true,
+  "hourly": true,
+  "webgl": true,
+  "slider": true,
+  "errors": []
+}

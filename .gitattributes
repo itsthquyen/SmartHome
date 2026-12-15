@@ -1,0 +1,8 @@
+* text=auto
+*.sh text eol=lf
+mvnw text eol=lf
+*.cmd text eol=crlf
+*.jsonl text eol=lf
+*.webm binary
+*.png binary
+*.pdf binary

@@ -1,0 +1,6 @@
+{
+  "realMicrophone": false,
+  "noSubmitBeforeConfirmation": true,
+  "oneRequest": true,
+  "playbackHook": true
+}

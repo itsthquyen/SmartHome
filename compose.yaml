@@ -1,0 +1,92 @@
+name: smartnest
+x-java: &java
+  image: smartnest-java:1.0
+  build: ./backend
+  restart: unless-stopped
+services:
+  db:
+    image: postgres:16.9-alpine
+    environment:
+      POSTGRES_DB: smartnest
+      POSTGRES_USER: smartnest
+      POSTGRES_PASSWORD: ${DB_PASSWORD:?run node scripts/init.mjs}
+    volumes: [pgdata:/var/lib/postgresql/data]
+    healthcheck:
+      test: ["CMD","pg_isready","-U","smartnest"]
+      interval: 4s
+      timeout: 3s
+      retries: 20
+    restart: unless-stopped
+  mqtt-init:
+    image: eclipse-mosquitto:2.0.22
+    user: root
+    entrypoint: ["/bin/sh","-ec"]
+    environment:
+      API_PASS: ${API_PASS:?}
+      SIM_PASS: ${SIM_PASS:?}
+      BOARD_PASS: ${BOARD_PASS:?}
+    volumes: [mqttauth:/auth]
+    command:
+      - |
+        mosquitto_passwd -b -c /auth/passwd backend "$$API_PASS"
+        mosquitto_passwd -b /auth/passwd simulator "$$SIM_PASS"
+        mosquitto_passwd -b /auth/passwd board "$$BOARD_PASS"
+        chown mosquitto:mosquitto /auth/passwd
+        chmod 600 /auth/passwd
+  broker:
+    image: smartnest-broker:latest
+    build: ./infra/mosquitto
+    depends_on:
+      mqtt-init: {condition: service_completed_successfully}
+    volumes:
+      - mqttauth:/auth:ro
+    ports: ["${MQTT_BIND:-127.0.0.1}:${MQTT_PORT:-18883}:1883"]
+    restart: unless-stopped
+  simulator:
+    <<: *java
+    depends_on: [broker]
+    environment:
+      SIMULATOR: true
+      MQTT_PASSWORD: ${SIM_PASS:?}
+      BOARD_ENABLED: ${BOARD_ENABLED:-false}
+      DEMO_MODE: ${DEMO_MODE:-false}
+  backend:
+    <<: *java
+    depends_on:
+      db: {condition: service_healthy}
+      broker: {condition: service_started}
+    environment:
+      DB_URL: jdbc:postgresql://db:5432/smartnest
+      DB_PASSWORD: ${DB_PASSWORD}
+      MQTT_PASSWORD: ${API_PASS}
+      DEMO_PASSWORD: ${DEMO_PASSWORD:?}
+      DEMO_MODE: ${DEMO_MODE:-false}
+      BOARD_ENABLED: ${BOARD_ENABLED:-false}
+      AI_DAILY_LIMIT: ${AI_DAILY_LIMIT:-500}
+      CHAT_PROVIDER: ${CHAT_PROVIDER:-none}
+      AI_MODEL: ${AI_MODEL:-qwen3:4b}
+      AI_KEY: ${AI_KEY:-disabled}
+      AI_URL: ${AI_URL:-http://host.docker.internal:11434}
+    healthcheck:
+      test: ["CMD-SHELL","wget -qO- http://127.0.0.1:8080/actuator/health | grep -q UP"]
+      interval: 5s
+      timeout: 4s
+      retries: 30
+  web:
+    image: smartnest-web:latest
+    build: ./frontend
+    ports: ["127.0.0.1:${WEB_PORT:-18080}:80"]
+    depends_on:
+      backend: {condition: service_healthy}
+    restart: unless-stopped
+  inference:
+    image: ghcr.io/ggml-org/llama.cpp:server
+    profiles: ["ai"]
+    command: ["-m","/models/nest.gguf","-a","nest-local","--host","0.0.0.0","--port","8080","--ctx-size","4096","--parallel","1","--threads","6","--jinja"]
+    volumes: [models:/models]
+    ports: ["127.0.0.1:18084:8080"]
+    restart: unless-stopped
+volumes:
+  models:
+  pgdata:
+  mqttauth:

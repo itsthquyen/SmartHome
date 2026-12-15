@@ -1,0 +1,154 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "SmartNest payload v1",
+  "oneOf": [
+    {
+      "type": "boolean"
+    },
+    {
+      "type": "object",
+      "properties": {
+        "schemaVersion": {
+          "const": 1
+        },
+        "commandId": {
+          "type": "string",
+          "format": "uuid"
+        },
+        "issuedAt": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "expiresAt": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "action": {
+          "enum": [
+            "SET_POWER",
+            "SET_SPEED",
+            "SET_VOLUME",
+            "SET_COVER",
+            "SET_BRIGHTNESS",
+            "SET_TEMPERATURE"
+          ]
+        },
+        "params": {
+          "$ref": "#/$defs/state"
+        }
+      },
+      "required": [
+        "schemaVersion",
+        "commandId",
+        "issuedAt",
+        "expiresAt",
+        "action",
+        "params"
+      ]
+    },
+    {
+      "type": "object",
+      "properties": {
+        "schemaVersion": {
+          "const": 1
+        },
+        "commandId": {
+          "type": "string",
+          "format": "uuid"
+        },
+        "bootId": {
+          "type": "string"
+        },
+        "seq": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "result": {
+          "enum": [
+            "APPLIED",
+            "REJECTED"
+          ]
+        },
+        "reported": {
+          "$ref": "#/$defs/state"
+        }
+      },
+      "required": [
+        "schemaVersion",
+        "commandId",
+        "bootId",
+        "seq",
+        "result",
+        "reported"
+      ]
+    },
+    {
+      "type": "object",
+      "properties": {
+        "bootId": {
+          "type": "string"
+        },
+        "seq": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "reported": {
+          "$ref": "#/$defs/state"
+        }
+      },
+      "required": [
+        "bootId",
+        "seq",
+        "reported"
+      ],
+      "additionalProperties": false
+    },
+    {
+      "type": "object",
+      "properties": {
+        "bootId": {
+          "type": "string"
+        },
+        "seq": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "metric": {
+          "enum": [
+            "temperature",
+            "humidity"
+          ]
+        },
+        "value": {
+          "type": "number"
+        }
+      },
+      "required": [
+        "bootId",
+        "seq",
+        "metric",
+        "value"
+      ]
+    }
+  ],
+  "$defs": {
+    "state": {
+      "type": "object",
+      "properties": {
+        "power": {
+          "type": "boolean"
+        },
+        "level": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 100
+        }
+      },
+      "required": [
+        "power",
+        "level"
+      ],
+      "additionalProperties": false
+    }
+  }
+}

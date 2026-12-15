@@ -1,0 +1,848 @@
+[
+  {
+    "slot": 0,
+    "room": "Phòng khách",
+    "name": "Đèn trần",
+    "kind": "light",
+    "value": true,
+    "aliases": "đèn chính",
+    "level": 0
+  },
+  {
+    "slot": 1,
+    "room": "Phòng ngủ",
+    "name": "Đèn ngủ",
+    "kind": "light",
+    "value": false,
+    "aliases": "đèn đầu giường|đèn bàn ngủ",
+    "level": 0
+  },
+  {
+    "slot": 2,
+    "room": "Phòng khách",
+    "name": "Tivi",
+    "kind": "tv",
+    "value": false,
+    "aliases": "tv|ti vi",
+    "level": 30
+  },
+  {
+    "slot": 3,
+    "room": "Phòng ngủ",
+    "name": "Đèn học",
+    "kind": "dim",
+    "value": false,
+    "aliases": "đèn bàn|đèn bàn học",
+    "level": 70
+  },
+  {
+    "slot": 4,
+    "room": "Phòng khách",
+    "name": "Quạt trần",
+    "kind": "fan",
+    "value": true,
+    "aliases": "quạt",
+    "level": 1
+  },
+  {
+    "slot": 5,
+    "room": "Phòng ngủ",
+    "name": "Quạt đứng",
+    "kind": "fan",
+    "value": false,
+    "aliases": "quạt",
+    "level": 1
+  },
+  {
+    "slot": 6,
+    "room": "Phòng khách",
+    "name": "Đèn trang trí",
+    "kind": "dim",
+    "value": false,
+    "aliases": "đèn led",
+    "level": 70
+  },
+  {
+    "slot": 7,
+    "room": "Phòng khách",
+    "name": "Điều hòa",
+    "kind": "ac",
+    "value": false,
+    "aliases": "máy lạnh",
+    "level": 26
+  },
+  {
+    "slot": 8,
+    "room": "Phòng khách",
+    "name": "Loa",
+    "kind": "audio",
+    "value": false,
+    "aliases": "loa bluetooth",
+    "level": 40
+  },
+  {
+    "slot": 9,
+    "room": "Phòng khách",
+    "name": "Rèm cửa",
+    "kind": "shade",
+    "value": true,
+    "aliases": "rèm",
+    "level": 0
+  },
+  {
+    "slot": 10,
+    "room": "Phòng khách",
+    "name": "Máy lọc không khí",
+    "kind": "power",
+    "value": true,
+    "aliases": "",
+    "level": 0
+  },
+  {
+    "slot": 11,
+    "room": "Phòng khách",
+    "name": "Robot hút bụi",
+    "kind": "power",
+    "value": false,
+    "aliases": "robot lau nhà",
+    "level": 0
+  },
+  {
+    "slot": 12,
+    "room": "Phòng khách",
+    "name": "Ổ cắm bàn trà",
+    "kind": "power",
+    "value": false,
+    "aliases": "",
+    "level": 0
+  },
+  {
+    "slot": 13,
+    "room": "Phòng khách",
+    "name": "Nhiệt độ",
+    "kind": "read",
+    "value": "27°C",
+    "aliases": "",
+    "level": 0
+  },
+  {
+    "slot": 14,
+    "room": "Phòng khách",
+    "name": "Độ ẩm",
+    "kind": "read",
+    "value": "62%",
+    "aliases": "",
+    "level": 0
+  },
+  {
+    "slot": 15,
+    "room": "Phòng khách",
+    "name": "Bụi mịn PM2.5",
+    "kind": "read",
+    "value": "12 µg/m³",
+    "aliases": "",
+    "level": 0
+  },
+  {
+    "slot": 16,
+    "room": "Phòng ngủ",
+    "name": "Đèn trần",
+    "kind": "light",
+    "value": false,
+    "aliases": "",
+    "level": 0
+  },
+  {
+    "slot": 17,
+    "room": "Phòng ngủ",
+    "name": "Đèn tủ đồ",
+    "kind": "light",
+    "value": false,
+    "aliases": "",
+    "level": 0
+  },
+  {
+    "slot": 18,
+    "room": "Phòng ngủ",
+    "name": "Điều hòa",
+    "kind": "ac",
+    "value": true,
+    "aliases": "máy lạnh",
+    "level": 26
+  },
+  {
+    "slot": 19,
+    "room": "Phòng ngủ",
+    "name": "Tivi",
+    "kind": "tv",
+    "value": false,
+    "aliases": "tv|ti vi",
+    "level": 30
+  },
+  {
+    "slot": 20,
+    "room": "Phòng ngủ",
+    "name": "Rèm cửa",
+    "kind": "shade",
+    "value": false,
+    "aliases": "rèm",
+    "level": 0
+  },
+  {
+    "slot": 21,
+    "room": "Phòng ngủ",
+    "name": "Máy tạo ẩm",
+    "kind": "power",
+    "value": false,
+    "aliases": "",
+    "level": 0
+  },
+  {
+    "slot": 22,
+    "room": "Phòng ngủ",
+    "name": "Ổ cắm đầu giường",
+    "kind": "power",
+    "value": false,
+    "aliases": "",
+    "level": 0
+  },
+  {
+    "slot": 23,
+    "room": "Phòng ngủ",
+    "name": "Nhiệt độ",
+    "kind": "read",
+    "value": "25°C",
+    "aliases": "",
+    "level": 0
+  },
+  {
+    "slot": 24,
+    "room": "Phòng ngủ",
+    "name": "Độ ẩm",
+    "kind": "read",
+    "value": "58%",
+    "aliases": "",
+    "level": 0
+  },
+  {
+    "slot": 25,
+    "room": "Phòng học",
+    "name": "Đèn trần",
+    "kind": "light",
+    "value": false,
+    "aliases": "",
+    "level": 0
+  },
+  {
+    "slot": 26,
+    "room": "Phòng học",
+    "name": "Đèn đọc sách",
+    "kind": "dim",
+    "value": false,
+    "aliases": "",
+    "level": 70
+  },
+  {
+    "slot": 27,
+    "room": "Phòng học",
+    "name": "Máy tính",
+    "kind": "power",
+    "value": false,
+    "aliases": "pc",
+    "level": 0
+  },
+  {
+    "slot": 28,
+    "room": "Phòng học",
+    "name": "Màn hình",
+    "kind": "power",
+    "value": false,
+    "aliases": "",
+    "level": 0
+  },
+  {
+    "slot": 29,
+    "room": "Phòng học",
+    "name": "Máy in",
+    "kind": "power",
+    "value": false,
+    "aliases": "",
+    "level": 0
+  },
+  {
+    "slot": 30,
+    "room": "Phòng học",
+    "name": "Loa vi tính",
+    "kind": "audio",
+    "value": false,
+    "aliases": "",
+    "level": 40
+  },
+  {
+    "slot": 31,
+    "room": "Phòng học",
+    "name": "Quạt bàn",
+    "kind": "fan",
+    "value": false,
+    "aliases": "",
+    "level": 1
+  },
+  {
+    "slot": 32,
+    "room": "Phòng học",
+    "name": "Ổ cắm bàn làm việc",
+    "kind": "power",
+    "value": false,
+    "aliases": "",
+    "level": 0
+  },
+  {
+    "slot": 33,
+    "room": "Phòng học",
+    "name": "Cảm biến ánh sáng",
+    "kind": "read",
+    "value": "480 lux",
+    "aliases": "",
+    "level": 0
+  },
+  {
+    "slot": 34,
+    "room": "Nhà bếp",
+    "name": "Đèn bếp",
+    "kind": "light",
+    "value": false,
+    "aliases": "",
+    "level": 0
+  },
+  {
+    "slot": 35,
+    "room": "Nhà bếp",
+    "name": "Đèn bàn ăn",
+    "kind": "dim",
+    "value": false,
+    "aliases": "",
+    "level": 70
+  },
+  {
+    "slot": 36,
+    "room": "Nhà bếp",
+    "name": "Đèn tủ bếp",
+    "kind": "light",
+    "value": false,
+    "aliases": "",
+    "level": 0
+  },
+  {
+    "slot": 37,
+    "room": "Nhà bếp",
+    "name": "Máy hút mùi",
+    "kind": "fan",
+    "value": false,
+    "aliases": "",
+    "level": 1
+  },
+  {
+    "slot": 38,
+    "room": "Nhà bếp",
+    "name": "Quạt thông gió",
+    "kind": "fan",
+    "value": false,
+    "aliases": "",
+    "level": 1
+  },
+  {
+    "slot": 39,
+    "room": "Nhà bếp",
+    "name": "Tủ lạnh",
+    "kind": "read",
+    "value": "4°C · Ngăn đá −18°C",
+    "aliases": "",
+    "level": 0
+  },
+  {
+    "slot": 40,
+    "room": "Nhà bếp",
+    "name": "Bếp từ",
+    "kind": "read",
+    "value": "Đã tắt",
+    "aliases": "",
+    "level": 0
+  },
+  {
+    "slot": 41,
+    "room": "Nhà bếp",
+    "name": "Lò vi sóng",
+    "kind": "read",
+    "value": "Chờ",
+    "aliases": "",
+    "level": 0
+  },
+  {
+    "slot": 42,
+    "room": "Nhà bếp",
+    "name": "Lò nướng",
+    "kind": "read",
+    "value": "Đã tắt",
+    "aliases": "",
+    "level": 0
+  },
+  {
+    "slot": 43,
+    "room": "Nhà bếp",
+    "name": "Nồi cơm điện",
+    "kind": "read",
+    "value": "Giữ ấm",
+    "aliases": "",
+    "level": 0
+  },
+  {
+    "slot": 44,
+    "room": "Nhà bếp",
+    "name": "Ấm siêu tốc",
+    "kind": "read",
+    "value": "Đã tắt",
+    "aliases": "",
+    "level": 0
+  },
+  {
+    "slot": 45,
+    "room": "Nhà bếp",
+    "name": "Nồi chiên không dầu",
+    "kind": "read",
+    "value": "Đã tắt",
+    "aliases": "",
+    "level": 0
+  },
+  {
+    "slot": 46,
+    "room": "Nhà bếp",
+    "name": "Máy pha cà phê",
+    "kind": "read",
+    "value": "Chờ",
+    "aliases": "",
+    "level": 0
+  },
+  {
+    "slot": 47,
+    "room": "Nhà bếp",
+    "name": "Máy rửa bát",
+    "kind": "read",
+    "value": "Còn 24 phút",
+    "aliases": "máy rửa chén",
+    "level": 0
+  },
+  {
+    "slot": 48,
+    "room": "Nhà bếp",
+    "name": "Máy lọc nước",
+    "kind": "read",
+    "value": "Lõi lọc còn 72%",
+    "aliases": "",
+    "level": 0
+  },
+  {
+    "slot": 49,
+    "room": "Nhà bếp",
+    "name": "Cảm biến gas",
+    "kind": "read",
+    "value": "Bình thường",
+    "aliases": "",
+    "level": 0
+  },
+  {
+    "slot": 50,
+    "room": "Nhà bếp",
+    "name": "Cảm biến khói",
+    "kind": "read",
+    "value": "Bình thường",
+    "aliases": "",
+    "level": 0
+  },
+  {
+    "slot": 51,
+    "room": "Phòng tắm",
+    "name": "Đèn phòng tắm",
+    "kind": "light",
+    "value": false,
+    "aliases": "",
+    "level": 0
+  },
+  {
+    "slot": 52,
+    "room": "Phòng tắm",
+    "name": "Đèn gương",
+    "kind": "dim",
+    "value": false,
+    "aliases": "",
+    "level": 70
+  },
+  {
+    "slot": 53,
+    "room": "Phòng tắm",
+    "name": "Quạt hút",
+    "kind": "fan",
+    "value": false,
+    "aliases": "",
+    "level": 1
+  },
+  {
+    "slot": 54,
+    "room": "Phòng tắm",
+    "name": "Bình nóng lạnh",
+    "kind": "read",
+    "value": "Đã tắt",
+    "aliases": "máy nước nóng",
+    "level": 0
+  },
+  {
+    "slot": 55,
+    "room": "Phòng tắm",
+    "name": "Đèn sưởi",
+    "kind": "read",
+    "value": "Đã tắt",
+    "aliases": "",
+    "level": 0
+  },
+  {
+    "slot": 56,
+    "room": "Phòng tắm",
+    "name": "Độ ẩm",
+    "kind": "read",
+    "value": "75%",
+    "aliases": "",
+    "level": 0
+  },
+  {
+    "slot": 57,
+    "room": "Phòng tắm",
+    "name": "Cảm biến rò nước",
+    "kind": "read",
+    "value": "Khô",
+    "aliases": "",
+    "level": 0
+  },
+  {
+    "slot": 58,
+    "room": "Khu giặt",
+    "name": "Đèn khu giặt",
+    "kind": "light",
+    "value": false,
+    "aliases": "",
+    "level": 0
+  },
+  {
+    "slot": 59,
+    "room": "Khu giặt",
+    "name": "Máy giặt",
+    "kind": "read",
+    "value": "Đang giặt · 32 phút",
+    "aliases": "",
+    "level": 0
+  },
+  {
+    "slot": 60,
+    "room": "Khu giặt",
+    "name": "Máy sấy",
+    "kind": "read",
+    "value": "Chờ",
+    "aliases": "",
+    "level": 0
+  },
+  {
+    "slot": 61,
+    "room": "Khu giặt",
+    "name": "Máy hút ẩm",
+    "kind": "power",
+    "value": false,
+    "aliases": "",
+    "level": 0
+  },
+  {
+    "slot": 62,
+    "room": "Khu giặt",
+    "name": "Giàn phơi",
+    "kind": "read",
+    "value": "Đã thu",
+    "aliases": "",
+    "level": 0
+  },
+  {
+    "slot": 63,
+    "room": "Khu giặt",
+    "name": "Cảm biến mưa",
+    "kind": "read",
+    "value": "Không mưa",
+    "aliases": "",
+    "level": 0
+  },
+  {
+    "slot": 64,
+    "room": "Hành lang",
+    "name": "Đèn hành lang",
+    "kind": "light",
+    "value": false,
+    "aliases": "",
+    "level": 0
+  },
+  {
+    "slot": 65,
+    "room": "Hành lang",
+    "name": "Đèn cầu thang",
+    "kind": "light",
+    "value": false,
+    "aliases": "",
+    "level": 0
+  },
+  {
+    "slot": 66,
+    "room": "Hành lang",
+    "name": "Đèn ban công",
+    "kind": "light",
+    "value": false,
+    "aliases": "",
+    "level": 0
+  },
+  {
+    "slot": 67,
+    "room": "Hành lang",
+    "name": "Cảm biến chuyển động",
+    "kind": "read",
+    "value": "Không có chuyển động",
+    "aliases": "",
+    "level": 0
+  },
+  {
+    "slot": 68,
+    "room": "Hành lang",
+    "name": "Cảm biến cửa sổ",
+    "kind": "read",
+    "value": "Đã đóng",
+    "aliases": "",
+    "level": 0
+  },
+  {
+    "slot": 69,
+    "room": "Hành lang",
+    "name": "Cảm biến khói",
+    "kind": "read",
+    "value": "Bình thường",
+    "aliases": "",
+    "level": 0
+  },
+  {
+    "slot": 70,
+    "room": "Sân vườn",
+    "name": "Đèn sân",
+    "kind": "light",
+    "value": false,
+    "aliases": "",
+    "level": 0
+  },
+  {
+    "slot": 71,
+    "room": "Sân vườn",
+    "name": "Đèn lối đi",
+    "kind": "light",
+    "value": false,
+    "aliases": "",
+    "level": 0
+  },
+  {
+    "slot": 72,
+    "room": "Sân vườn",
+    "name": "Đèn cây",
+    "kind": "dim",
+    "value": false,
+    "aliases": "",
+    "level": 70
+  },
+  {
+    "slot": 73,
+    "room": "Sân vườn",
+    "name": "Tưới cây",
+    "kind": "power",
+    "value": false,
+    "aliases": "vòi tưới",
+    "level": 0
+  },
+  {
+    "slot": 74,
+    "room": "Sân vườn",
+    "name": "Độ ẩm đất",
+    "kind": "read",
+    "value": "45%",
+    "aliases": "",
+    "level": 0
+  },
+  {
+    "slot": 75,
+    "room": "Sân vườn",
+    "name": "Nhiệt độ",
+    "kind": "read",
+    "value": "29°C",
+    "aliases": "",
+    "level": 0
+  },
+  {
+    "slot": 76,
+    "room": "Sân vườn",
+    "name": "Máy bơm",
+    "kind": "read",
+    "value": "Nghỉ",
+    "aliases": "",
+    "level": 0
+  },
+  {
+    "slot": 77,
+    "room": "Sân vườn",
+    "name": "Mực nước bồn",
+    "kind": "read",
+    "value": "82%",
+    "aliases": "",
+    "level": 0
+  },
+  {
+    "slot": 78,
+    "room": "Cổng & gara",
+    "name": "Đèn cổng",
+    "kind": "light",
+    "value": false,
+    "aliases": "",
+    "level": 0
+  },
+  {
+    "slot": 79,
+    "room": "Cổng & gara",
+    "name": "Đèn gara",
+    "kind": "light",
+    "value": false,
+    "aliases": "",
+    "level": 0
+  },
+  {
+    "slot": 80,
+    "room": "Cổng & gara",
+    "name": "Chuông cửa",
+    "kind": "read",
+    "value": "Chờ",
+    "aliases": "",
+    "level": 0
+  },
+  {
+    "slot": 81,
+    "room": "Cổng & gara",
+    "name": "Khóa cửa",
+    "kind": "read",
+    "value": "Đã khóa",
+    "aliases": "khóa thông minh",
+    "level": 0
+  },
+  {
+    "slot": 82,
+    "room": "Cổng & gara",
+    "name": "Cửa cuốn",
+    "kind": "read",
+    "value": "Đã đóng",
+    "aliases": "",
+    "level": 0
+  },
+  {
+    "slot": 83,
+    "room": "Cổng & gara",
+    "name": "Cổng tự động",
+    "kind": "read",
+    "value": "Đã đóng",
+    "aliases": "",
+    "level": 0
+  },
+  {
+    "slot": 84,
+    "room": "Cổng & gara",
+    "name": "Camera",
+    "kind": "read",
+    "value": "Trực tuyến · Không có video",
+    "aliases": "",
+    "level": 0
+  },
+  {
+    "slot": 85,
+    "room": "Cổng & gara",
+    "name": "Bộ sạc xe",
+    "kind": "read",
+    "value": "Chưa cắm",
+    "aliases": "",
+    "level": 0
+  },
+  {
+    "slot": 86,
+    "room": "Hệ thống",
+    "name": "Bộ phát Wi-Fi",
+    "kind": "read",
+    "value": "Trực tuyến",
+    "aliases": "wifi|router",
+    "level": 0
+  },
+  {
+    "slot": 87,
+    "room": "Hệ thống",
+    "name": "Bộ điều khiển trung tâm",
+    "kind": "read",
+    "value": "Trực tuyến",
+    "aliases": "hub",
+    "level": 0
+  },
+  {
+    "slot": 88,
+    "room": "Hệ thống",
+    "name": "Đồng hồ điện",
+    "kind": "read",
+    "value": "8,4 kWh hôm nay",
+    "aliases": "",
+    "level": 0
+  },
+  {
+    "slot": 89,
+    "room": "Hệ thống",
+    "name": "Đồng hồ nước",
+    "kind": "read",
+    "value": "325 lít hôm nay",
+    "aliases": "",
+    "level": 0
+  },
+  {
+    "slot": 90,
+    "room": "Hệ thống",
+    "name": "Điện mặt trời",
+    "kind": "read",
+    "value": "1,2 kW",
+    "aliases": "",
+    "level": 0
+  },
+  {
+    "slot": 91,
+    "room": "Hệ thống",
+    "name": "Pin lưu trữ",
+    "kind": "read",
+    "value": "78%",
+    "aliases": "",
+    "level": 0
+  },
+  {
+    "slot": 92,
+    "room": "Hệ thống",
+    "name": "Van nước tổng",
+    "kind": "read",
+    "value": "Đang mở",
+    "aliases": "",
+    "level": 0
+  },
+  {
+    "slot": 93,
+    "room": "Hệ thống",
+    "name": "Báo cháy",
+    "kind": "read",
+    "value": "Bình thường",
+    "aliases": "",
+    "level": 0
+  }
+]
